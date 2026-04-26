@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Task 5 - API Integration</title>
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#43cea2,#185a9d);
+padding:20px;
+}
+
+.card{
+background:white;
+padding:35px;
+border-radius:15px;
+box-shadow:0 8px 20px rgba(0,0,0,0.2);
+width:500px;
+text-align:center;
+}
+
+h1{
+margin-bottom:20px;
+color:#333;
+}
+
+button{
+padding:12px 25px;
+font-size:18px;
+border:none;
+border-radius:8px;
+background:#2196f3;
+color:white;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#0b7dda;
+}
+
+#result{
+margin-top:20px;
+padding:15px;
+background:#f4f4f4;
+border-radius:10px;
+color:#444;
+font-size:18px;
+line-height:1.5;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+<h1>API Data Fetch</h1>
+
+<button onclick="getData()">Load Data</button>
+
+<div id="result">Click button to load data...</div>
+</div>
+
+<script>
+function getData(){
+fetch("https://jsonplaceholder.typicode.com/posts/1")
+.then(response => response.json())
+.then(data => {
+document.getElementById("result").innerHTML =
+"<b>Title:</b> " + data.title + "<br><br><b>Body:</b> " + data.body;
+});
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Task 2 - Inline CSS</title>
+</head>
+
+<body style="margin:0; font-family:Arial, sans-serif; background:linear-gradient(135deg,#74ebd5,#ACB6E5);">
+
+<div style="width:80%; margin:80px auto; background:white; padding:40px; border-radius:15px; box-shadow:0 8px 20px rgba(0,0,0,0.2); text-align:center;">
+
+<h1 style="color:#2c3e50; font-size:45px;">Inline CSS Example</h1>
+
+<p style="color:#555; font-size:22px;">
+This page is styled using inline CSS with a modern professional design.
+</p>
+
+<button onclick="showMsg()" style="padding:12px 25px; font-size:18px; border:none; border-radius:8px; background:#3498db; color:white; cursor:pointer;">
+Learn More
+</button>
+
+<p id="msg" style="margin-top:20px; font-size:20px; color:green;"></p>
+
+</div>
+
+<script>
+function showMsg(){
+document.getElementById("msg").innerHTML="Welcome! You clicked the button successfully.";
+}
+</script>
+
+</body>
+</html>

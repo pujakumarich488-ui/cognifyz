@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Task 3 - Responsive Design</title>
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#667eea,#764ba2);
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:20px;
+}
+
+.container{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+width:100%;
+max-width:1100px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 8px 20px rgba(0,0,0,0.2);
+text-align:center;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h2{
+color:#333;
+margin-bottom:10px;
+}
+
+.card p{
+color:#666;
+font-size:16px;
+}
+
+@media(max-width:900px){
+.container{
+grid-template-columns:repeat(2,1fr);
+}
+}
+
+@media(max-width:600px){
+.container{
+grid-template-columns:1fr;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card">
+<h2>Fast</h2>
+<p>Responsive layouts adjust smoothly on all devices.</p>
+</div>
+
+<div class="card">
+<h2>Modern</h2>
+<p>Clean professional card design with hover effects.</p>
+</div>
+
+<div class="card">
+<h2>Flexible</h2>
+<p>Grid changes automatically for mobile, tablet and desktop.</p>
+</div>
+
+</div>
+
+</body>
+</html>

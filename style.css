@@ -1,0 +1,24 @@
+body{
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.container{
+  padding: 20px;
+  text-align: center;
+}
+
+.box{
+  background: lightblue;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 10px;
+}
+
+@media (max-width: 600px){
+  .box{
+    background: lightgreen;
+    font-size: 14px;
+  }
+}
